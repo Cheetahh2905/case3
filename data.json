@@ -1,0 +1,43 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Nguyễn Văn Admin",
+      "username": "admin",
+      "password": "123",
+      "role": "admin"
+    },
+    {
+      "id": "u2",
+      "name": "Trần Thị Thu",
+      "username": "user1",
+      "password": "123",
+      "role": "user"
+    },
+    {
+      "id": "dce3",
+      "name": "Trần Trọng Phúc",
+      "username": "Phuctt",
+      "password": "123",
+      "role": "user"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "t1",
+      "userId": "u2",
+      "type": "income",
+      "amount": 10000000,
+      "description": "Lương tháng 7",
+      "date": "2024-07-01"
+    },
+    {
+      "id": "t2",
+      "userId": "u2",
+      "type": "expense",
+      "amount": 3000000,
+      "description": "Thanh toán tiền điện, nước",
+      "date": "2024-07-03"
+    }
+  ]
+}
